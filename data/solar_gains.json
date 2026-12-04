@@ -1,0 +1,19 @@
+{
+  "_comment": "Solar gain values in W/m² for peak summer conditions. Source: AIRAH Technical Handbook.",
+  "_orientations": ["N", "NE", "E", "SE", "S", "SW", "W", "NW"],
+  "Adelaide":    { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Ballarat":    { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Brisbane":    { "N": 270, "NE": 370, "E": 430, "SE": 380, "S": 120, "SW": 380, "W": 430, "NW": 370 },
+  "Cairns":      { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Canberra":    { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Darwin":      { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Geelong":     { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Gold Coast":  { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Hobart":      { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Melbourne":   { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Newcastle":   { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Perth":       { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Sydney":      { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Townsville":  { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null },
+  "Wollongong":  { "N": null, "NE": null, "E": null, "SE": null, "S": null, "SW": null, "W": null, "NW": null }
+}

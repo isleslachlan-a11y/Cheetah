@@ -1,0 +1,20 @@
+{
+  "single_glass": {
+    "label": "Single glass (U=6.02)",
+    "u_value_winter": 6.41,
+    "u_value_summer": 6.02,
+    "shgc": null
+  },
+  "double_glass": {
+    "label": "Double glass (U=3.21)",
+    "u_value_winter": 3.31,
+    "u_value_summer": 3.21,
+    "shgc": null
+  },
+  "single_glass_blind": {
+    "label": "Single glass with blind (U=3.07)",
+    "u_value_winter": 3.16,
+    "u_value_summer": 3.07,
+    "shgc": null
+  }
+}

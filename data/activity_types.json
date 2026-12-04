@@ -1,0 +1,73 @@
+{
+  "seated_rest_day": {
+    "label": "Seated at rest – day (theatre, cinema matinee) (65W S, 30W L)",
+    "sensible_w": 65,
+    "latent_w": 30
+  },
+  "seated_rest_night": {
+    "label": "Seated at rest – night (theatre, cinema evening) (70W S, 35W L)",
+    "sensible_w": 70,
+    "latent_w": 35
+  },
+  "seated_very_light": {
+    "label": "Seated, very light work (offices, hotels, apartments) (70W S, 45W L)",
+    "sensible_w": 70,
+    "latent_w": 45
+  },
+  "moderately_active_office": {
+    "label": "Moderately active office work (offices, hotels, apartments) (75W S, 55W L)",
+    "sensible_w": 75,
+    "latent_w": 55
+  },
+  "standing_light_walking": {
+    "label": "Standing, light work, walking (department store, retail) (75W S, 55W L)",
+    "sensible_w": 75,
+    "latent_w": 55
+  },
+  "walking_standing_bank": {
+    "label": "Walking, standing (bank, chemist) (75W S, 70W L)",
+    "sensible_w": 75,
+    "latent_w": 70
+  },
+  "sedentary_restaurant": {
+    "label": "Sedentary work (restaurant) (80W S, 80W L)",
+    "sensible_w": 80,
+    "latent_w": 80
+  },
+  "light_bench_work": {
+    "label": "Light bench work (factory – inspection) (80W S, 140W L)",
+    "sensible_w": 80,
+    "latent_w": 140
+  },
+  "moderate_dancing": {
+    "label": "Moderate dancing (dance auditorium) (90W S, 160W L)",
+    "sensible_w": 90,
+    "latent_w": 160
+  },
+  "light_machine_work": {
+    "label": "Walking 4km/h, light machine work (factory – assembly) (85W S, ?W L)",
+    "sensible_w": 185,
+    "latent_w": 0,
+    "_note": "DATA GAP: Latent heat value not available in AIRAH source table for this activity type. A value of 0 W/person has been assumed. Review and override manually if required."
+  },
+  "bowling": {
+    "label": "Bowling (bowling alley) (170W S, 255W L)",
+    "sensible_w": 170,
+    "latent_w": 255
+  },
+  "heavy_work": {
+    "label": "Heavy work (factory – manufacture) (170W S, 255W L)",
+    "sensible_w": 170,
+    "latent_w": 255
+  },
+  "heavy_machine_lifting": {
+    "label": "Heavy machine work, lifting (factory – construction) (185W S, 285W L)",
+    "sensible_w": 185,
+    "latent_w": 285
+  },
+  "athletics": {
+    "label": "Athletics (gymnasium) (210W S, 315W L)",
+    "sensible_w": 210,
+    "latent_w": 315
+  }
+}

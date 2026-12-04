@@ -1,0 +1,97 @@
+{
+  "concrete_dense_plaster": {
+    "label": "Concrete, dense, with indoor plaster (U = 3.9)",
+    "category": "masonry",
+    "u_value": 3.9
+  },
+  "concrete_dense_no_plaster": {
+    "label": "Concrete, dense, without plaster (U = 4.6)",
+    "category": "masonry",
+    "u_value": 4.6
+  },
+  "concrete_scoria_tiles": {
+    "label": "Concrete (scoria) with ceramic tiles (U = 3.2)",
+    "category": "masonry",
+    "u_value": 3.2
+  },
+  "cavity_brick_plaster": {
+    "label": "Cavity brick with indoor plaster (U = 1.6)",
+    "category": "masonry",
+    "u_value": 1.6
+  },
+  "cavity_brick_no_plaster": {
+    "label": "Cavity brick without indoor plaster (U = 1.7)",
+    "category": "masonry",
+    "u_value": 1.7
+  },
+  "cavity_brick_urea": {
+    "label": "Cavity brick with indoor plaster (urea formaldehyde cavity) (U = 0.5)",
+    "category": "masonry",
+    "u_value": 0.5
+  },
+  "concrete_block_200_plaster": {
+    "label": "Concrete block 200mm with indoor plaster (U = 2.4)",
+    "category": "masonry",
+    "u_value": 2.4
+  },
+  "concrete_block_200_no_plaster": {
+    "label": "Concrete block 200mm without plaster (U = 2.5)",
+    "category": "masonry",
+    "u_value": 2.5
+  },
+  "cavity_concrete_100_plaster": {
+    "label": "Cavity concrete block 100mm with indoor plaster (U = 1.7)",
+    "category": "masonry",
+    "u_value": 1.7
+  },
+  "cavity_concrete_100_no_plaster": {
+    "label": "Cavity concrete block 100mm without plaster (U = 1.2)",
+    "category": "masonry",
+    "u_value": 1.2
+  },
+  "adobe": {
+    "label": "Adobe (U = 2.5)",
+    "category": "masonry",
+    "u_value": 2.5
+  },
+  "brick_veneer": {
+    "label": "Brick veneer (U = 1.9)",
+    "category": "frame",
+    "u_value": 1.9
+  },
+  "brick_veneer_rfl_outside": {
+    "label": "Brick veneer – RFL on outside of frame (U = 0.6)",
+    "category": "frame",
+    "u_value": 0.6
+  },
+  "brick_veneer_rfl_inside": {
+    "label": "Brick veneer – RFL on inside of frame (U = 1.0)",
+    "category": "frame",
+    "u_value": 1.0
+  },
+  "weatherboards": {
+    "label": "Weatherboards (U = 2.2)",
+    "category": "frame",
+    "u_value": 2.2
+  },
+  "polystyrene_fibro": {
+    "label": "Polystyrene, fibro cement sheet (U = 1.1)",
+    "category": "sandwich_panel",
+    "u_value": 1.1
+  },
+  "polyurethane_fibro": {
+    "label": "Polyurethane, fibro cement sheet (U = 0.5)",
+    "category": "sandwich_panel",
+    "u_value": 0.5
+  },
+  "gypsum_board": {
+    "label": "Gypsum board (U = 1.9)",
+    "category": "partition",
+    "u_value": 1.9
+  },
+  "gypsum_board_reflective": {
+    "label": "Gypsum board with one reflective backed gypsum board (U = 1.0)",
+    "category": "partition",
+    "u_value": 1.0
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "_comment": "Design conditions sourced from AIRAH DA09 / BOM 1% design values.",
+  "_summer_fields": "summer_db (°C DB), summer_wb (°C WB), summer_enthalpy (kJ/kg), summer_humidity_ratio (kg/kg)",
+  "_winter_fields": "winter_db (°C DB), winter_enthalpy (kJ/kg), winter_humidity_ratio (kg/kg)",
+  "Adelaide": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Ballarat": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Brisbane": {
+    "summer_db": 32,
+    "summer_wb": 25.5,
+    "summer_enthalpy": 78.13,
+    "summer_humidity_ratio": 0.01794,
+    "winter_db": 7,
+    "winter_enthalpy": 14.83,
+    "winter_humidity_ratio": 0.00309
+  },
+  "Cairns": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Canberra": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Darwin": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Geelong": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Gold Coast": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Hobart": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Melbourne": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Newcastle": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Perth": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Sydney": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Townsville": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  },
+  "Wollongong": {
+    "summer_db": null,
+    "summer_wb": null,
+    "summer_enthalpy": null,
+    "summer_humidity_ratio": null,
+    "winter_db": null,
+    "winter_enthalpy": null,
+    "winter_humidity_ratio": null
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "concrete_slab": {
+    "label": "Concrete slab",
+    "category": "conditioned_floor_room_below (Uup = 3.46, Udown = 2.57)",
+    "u_value_up": 3.46,
+    "u_value_down": 2.57
+  },
+  "concrete_slab_vinyl": {
+    "label": "Concrete slab with 2mm vinyl tiles (Uup = 3.42, Udown = 2.55)",
+    "category": "conditioned_floor_room_below",
+    "u_value_up": 3.42,
+    "u_value_down": 2.55
+  },
+  "concrete_slab_carpet": {
+    "label": "Concrete slab with 6mm carpet & 15mm hair underfelt (Uup = 1.43, Udown = 1.25)",
+    "category": "conditioned_floor_room_below",
+    "u_value_up": 1.43,
+    "u_value_down": 1.25
+  },
+  "timber": {
+    "label": "Timber (Uup = 2.95, Udown = 2.28)",
+    "category": "conditioned_floor_room_below",
+    "u_value_up": 2.95,
+    "u_value_down": 2.28
+  },
+  "timber_vinyl": {
+    "label": "Timber with 2mm vinyl tiles (Uup = 2.92, Udown = 2.26) ",
+    "category": "conditioned_floor_room_below",
+    "u_value_up": 2.92,
+    "u_value_down": 2.26
+  },
+  "timber_carpet": {
+    "label": "Timber with 6mm carpet & 15mm hair underfelt (Uup = 1.34, Udown = 1.18)",
+    "category": "conditioned_floor_room_below",
+    "u_value_up": 1.34,
+    "u_value_down": 1.18
+  },
+  "concrete_slab_vent": {
+    "label": "Concrete slab (Uup = 4.57, Udown = 3.86)",
+    "category": "conditioned_floor_ventilated",
+    "u_value_up": 4.57,
+    "u_value_down": 3.86
+  },
+  "concrete_slab_vinyl_vent": {
+    "label": "Concrete slab with 2mm vinyl tiles (Uup = 4.50, Udown = 3.82)",
+    "category": "conditioned_floor_ventilated",
+    "u_value_up": 4.50,
+    "u_value_down": 3.82
+  },
+  "concrete_slab_carpet_vent": {
+    "label": "Concrete slab with 6mm carpet & 15mm hair underfelt (Uup = 1.59, Udown = 1.49)",
+    "category": "conditioned_floor_ventilated",
+    "u_value_up": 1.59,
+    "u_value_down": 1.49
+  },
+  "timber_vent": {
+    "label": "Timber (Uup = 3.72, Udown = 3.24)",
+    "category": "conditioned_floor_ventilated",
+    "u_value_up": 3.72,
+    "u_value_down": 3.24
+  },
+  "timber_vinyl_vent": {
+    "label": "Timber with 2mm vinyl tiles (Uup = 3.68, Udown = 3.21)",
+    "category": "conditioned_floor_ventilated",
+    "u_value_up": 3.68,
+    "u_value_down": 3.21
+  },
+  "timber_carpet_vent": {
+    "label": "Timber with 6mm carpet & 15mm hair underfelt (Uup = 1.47, Udown = 1.39)",
+    "category": "conditioned_floor_ventilated",
+    "u_value_up": 1.47,
+    "u_value_down": 1.39
+  },
+  "builtup_concrete_gypsum": {
+    "label": "Built up roof, concrete slab, gypsum board (Uup = 1.93, Udown = 1.73)",
+    "category": "flat_roof",
+    "u_value_up": 1.93,
+    "u_value_down": 1.73
+  },
+  "metal_deck_bulk_straw": {
+    "label": "Metal deck, bulk insulation, straw (compressed, faced) (Uup = 0.36, Udown = 0.35)",
+    "category": "flat_roof",
+    "u_value_up": 0.36,
+    "u_value_down": 0.35
+  },
+  "metal_deck_rfl_gypsum": {
+    "label": "Metal deck, RFL, gypsum board (Uup = 0.95, Udown = 0.50)",
+    "category": "flat_roof",
+    "u_value_up": 0.95,
+    "u_value_down": 0.50
+  },
+  "metal_deck_bulk_rfl_gypsum": {
+    "label": "Metal deck, bulk insulation, RFL, gypsum board (Uup = 0.78, Udown = 0.44)",
+    "category": "flat_roof",
+    "u_value_up": 0.78,
+    "u_value_down": 0.44
+  },
+  "metal_deck_bulk_rfl_bulk_gypsum": {
+    "label": "Metal deck, bulk insulation, RFL, bulk insulation, gypsum board (Uup = 0.41, Udown = 0.29)",
+    "category": "flat_roof",
+    "u_value_up": 0.41,
+    "u_value_down": 0.29
+  },
+  "builtup_timber_gypsum": {
+    "label": "Built up roof, timber, gypsum board (Uup = 1.59, Udown = 1.45)",
+    "category": "flat_roof",
+    "u_value_up": 1.59,
+    "u_value_down": 1.45
+  },
+  "tiled_gypsum": {
+    "label": "Tiled roof, gypsum board (Uup = 3.37, Udown = 1.32)",
+    "category": "pitched_roof",
+    "u_value_up": 3.37,
+    "u_value_down": 1.32
+  },
+  "tiled_r2_gypsum": {
+    "label": "Tiled roof, R2 bulk insulation, gypsum board (Uup = 0.44, Udown = 0.36)",
+    "category": "pitched_roof",
+    "u_value_up": 0.44,
+    "u_value_down": 0.36
+  },
+  "tiled_rfl_r2_gypsum": {
+    "label": "Tiled roof, RFL, R2 bulk insulation, gypsum board (Uup = 0.38, Udown = 0.27)",
+    "category": "pitched_roof",
+    "u_value_up": 0.38,
+    "u_value_down": 0.27
+  }
+}
